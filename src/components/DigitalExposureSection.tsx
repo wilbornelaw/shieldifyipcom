@@ -1,0 +1,1 @@
+// Removed homepage signature section.
